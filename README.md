@@ -19,6 +19,8 @@
 
 ## 01 / Sobre mim
 
+Trabalho desde 2018 com atendimento e operações na AeC. Essa vivência me deu visão de processo, registro de demandas e identificação de gargalos — hoje aplico isso construindo aplicações e automações que reduzem trabalho manual. Busco minha primeira oportunidade como desenvolvedor júnior, preferencialmente remota.
+
 <img src="./assets/terminal.svg" width="100%" alt="whoami: Ially Schinke — Desenvolvedor Full Stack em formação. current_focus: Desenvolvimento web | Visão computacional | Creative coding. status: Sempre aprendendo. Sempre criando." />
 
 Estudante do SENAC, desenvolvo aplicações web, exploro automação, acessibilidade e experiências digitais interativas. Gosto de combinar programação, arte e tecnologia para transformar ideias em projetos.
@@ -43,12 +45,23 @@ Estudante do SENAC, desenvolvo aplicações web, exploro automação, acessibili
 ### Backend
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"width="44" height="44" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="44" height="44" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original-wordmark.svg" width="44" height="44" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original-wordmark.svg"width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original-wordmark.svg" width="44" height="44" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="44" height="44" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jwt/jwt-original.svg" width="44" height="44" />
 </p>
 
-<sub>Node.js · Express · Fastify</sub>
+<sub>Node.js · Express · Fastify · APIs REST · Swagger/OpenAPI · JWT/bcrypt</sub>
+
+### Qualidade
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" width="44" height="44" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="44" height="44" />
+</p>
+
+<sub>Vitest · Playwright</sub>
 
 ### Banco de dados
 
