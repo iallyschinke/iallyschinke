@@ -9,6 +9,10 @@
   <a href="https://iallyschinke.github.io/Ially-Portfolio/">Portfólio</a> ·
   <a href="mailto:iallyschinke@gmail.com">E-mail</a> ·
   <a href="https://github.com/iallyschinke?tab=repositories">Repositórios</a>
+
+  **Buscando oportunidade júnior full stack (remoto)** — React · TypeScript · Node.js · APIs REST
+
+[LinkedIn](https://www.linkedin.com/in/ially-schinke-473601129/) · [Portfólio](https://iallyschinke.github.io)
 </p>
 
 ---
